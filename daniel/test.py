@@ -6,3 +6,7 @@ A = np.asarray(A)
 print(A[1, :, 1])
 
 #add comment for commit
+
+import pandas as pd
+
+#added import for pands
